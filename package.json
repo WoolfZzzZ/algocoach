@@ -1,0 +1,26 @@
+{
+  "name": "algocoach",
+  "version": "1.0.0",
+  "description": "AlgoCoach - Personalized Competitive Programming Coach Full-Stack Platform",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "test:server": "npm --prefix server run test:e2e",
+    "test:all": "npm --prefix server run test:db && npm --prefix server run test:auth && npm --prefix server run test:cf && npm --prefix server run test:analytics && npm --prefix server run test:rec && npm --prefix server run test:gemini && npm --prefix server run test:cron && npm --prefix server run test:e2e"
+  },
+  "keywords": [
+    "codeforces",
+    "competitive-programming",
+    "ai-coach",
+    "gemini",
+    "recommendations",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "AlgoCoach Team",
+  "license": "MIT"
+}
